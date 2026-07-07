@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/audio", "destination": "/api/audio" },
+    { "source": "/", "destination": "/api/audio" }
+  ],
+  "functions": {
+    "api/audio.js": { "maxDuration": 60 }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "energy-sound-vercel",
+  "version": "1.0.0",
+  "description": "Resolve + proxy do audio do YouTube (via proxy residencial) para o script Energy Sound / FiveM — serverless no Vercel",
+  "dependencies": {
+    "https-proxy-agent": "^7.0.5"
+  }
+}
